@@ -11,6 +11,7 @@ title: 2026's Devlog
 > - [Reliability Lessons From SQLite - Richard Hipp | SSW 2026](https://youtu.be/V_qzqY1bb7I?si=g_c6RHN8HjUFW7I0)
 > - Cyberpunk Edgerunners 2
 > - Bugonia (2025)
+> - The Lighthouse (2019)
 
 
 ## 1X.11
