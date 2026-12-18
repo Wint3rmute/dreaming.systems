@@ -4,6 +4,14 @@ title: 2026's Devlog
 
 <!-- {{ <video src="/infohazard.mp4" title="In my dream, I saw him. The man without a head." /> }} -->
 
+## 1X.12
+
+> Listening:
+>
+> - CHVRCHES - Overthinker
+> - Lola Young - Messy
+
+
 ## 2X.11
 
 > Watching:
@@ -19,7 +27,6 @@ title: 2026's Devlog
 > Listening:
 >
 > - Big Thief - Simulation Swarm
->
 
 
 ## 0X.11
