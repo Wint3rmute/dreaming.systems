@@ -4,6 +4,17 @@ title: 2026's Devlog
 
 <!-- {{ <video src="/infohazard.mp4" title="In my dream, I saw him. The man without a head." /> }} -->
 
+## 2X.12
+
+> Listening:
+>
+> - Ecco2k - Industrial Strength
+>
+> Watching:
+>
+> - The Witch (2016)
+
+
 ## 1X.12
 
 > Listening:
