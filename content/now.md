@@ -13,6 +13,7 @@ title: 2026's Devlog
 > Watching:
 >
 > - The Witch (2016)
+> - Star Wars: Andor
 
 
 ## 1X.12
