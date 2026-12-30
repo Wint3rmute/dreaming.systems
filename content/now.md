@@ -4,6 +4,13 @@ title: 2026's Devlog
 
 <!-- {{ <video src="/infohazard.mp4" title="In my dream, I saw him. The man without a head." /> }} -->
 
+## 3X.12
+
+> Watching:
+>
+> - Dune: Part Three
+
+
 ## 2X.12
 
 > Listening:
