@@ -197,3 +197,7 @@ _TODO:_ shorten this stuff, cmon man.
 > ~ Ralph Waldo Emerson
 
 > Perchance. (you can't just say "perchance")
+
+> A computer can never be held accountable. Therefore, a computer must never make a management decision.
+>
+> ~ An IBM training manual
